@@ -1,2 +1,2 @@
 # travel
-Photos and experience from traveling
+Photos and experiences from traveling
